@@ -8,7 +8,7 @@ script estimates only the local offset in one recording window by correlating:
 
 It does not estimate the 0.96 rate term, establish whole-film linearity, or
 bridge retained ad breaks. Script 12 independently audits the relative rate
-between the two off-air copies; it does not establish this release-to-FilmFour
+between the two copies; it does not establish this release-to-FilmFour
 rate term.
 """
 

@@ -13,6 +13,32 @@ post-snapshot audit results below were regenerated from the source inputs on
 
 ---
 
+## Errata (2026-12-29)
+
+**Source of `first_love.mp4`.** Earlier versions of this file called the 92.9-minute
+copy an off-air recording. That was wrong. It is a shorter, abridged copy, not a
+broadcast recording, and it is no longer used as a source. The essay now takes every
+figure, shot timing and audio measurement from the complete FilmFour recording. The
+archived outputs of scripts 04, 05 and 06, and the cross-copy audits 12 and 13, are
+kept for the record only.
+
+**A.9.** The archived result for the animated block, 10 segments at a mean of 2.604 s,
+counts smoke, flashes and passing foreground objects as cuts. Checked against the
+frames of the FilmFour recording, the block has **5 shots, mean 5.23 s, median 5.76 s**,
+and the live-action climax before it (6046.84–6707.32 s) has **102 shots, mean 6.48 s,
+median 3.62 s**. The comparison drawn from the old figures, that the animation is cut
+about three times as fast as the fight, is withdrawn. The new shot list is
+[`outputs/climax_shotlist_filmfour_2026-12-29.csv`](outputs/climax_shotlist_filmfour_2026-12-29.csv);
+it is a single annotation pass.
+
+**Labels.** The held close-up at c. 5946 s on the FilmFour recording is Chiachi, not
+Julie. The window 2147.4–2301.0 s, called the betrayal sequence in scripts 10 and 11
+and in `data/cinemetrics/`, is the scene in which Julie is held at gunpoint. File names
+are unchanged so that existing links and checksums still work; the measurements are
+unaffected.
+
+---
+
 ## What is not here
 
 **No film, subtitle, frame-grab or extracted audio media is redistributed.** The
@@ -20,7 +46,7 @@ scripts expect user-supplied inputs:
 
 | Input | What it is |
 |---|---|
-| `first_love.mp4` | 92.9-minute off-air copy used by the earlier A.8–A.10 passes |
+| `first_love.mp4` | 92.9-minute abridged copy used by the earlier A.8–A.10 passes. **Not a FilmFour or other off-air recording; withdrawn as a source, see Errata** |
 | `first_love_FilmFour_2026-01-12.mp4` | Complete off-air FilmFour recording used by the later audits |
 | `first_love_en.srt` | English subtitle track, 1,073 entries, release timecodes |
 | `first_love_ja.srt` | Japanese subtitle track, 39 entries (sparse community upload) |
@@ -40,18 +66,18 @@ Three clocks are involved and they are not interchangeable.
 |---|---|---|
 | Release track | Body-text timecodes | c. 108 min |
 | Complete off-air FilmFour recording | Figure-caption recording clock; scripts 10–14 where specified | 134.9 min, 25 fps, 720×576, retained ad breaks |
-| 92.9-minute off-air copy | Earlier A.8–A.10 passes and one side of the cross-copy audits | 92.9 min, 24 fps, 1280×538, abridged |
+| 92.9-minute abridged copy (withdrawn) | Earlier A.8–A.10 passes and one side of the cross-copy audits | 92.9 min, 24 fps, 1280×538, abridged |
 
 Body timecodes were checked against `first_love_en.srt`: `Are you going to increase your
 debt again?` at 00:11:29 (subtitle 00:11:29.64); `Yasu, Monica wants a hit` at 00:11:59
 (00:11:59.59); the on-screen threat at 00:23:49 (00:23:49.72) and 00:32:06
 (00:32:06.05); and `Yasu! No!` at 00:39:48 (00:39:48.51).
 
-The two off-air copies also differ in playback rate. Script 12 independently tests
+The two copies also differ in playback rate. Script 12 independently tests
 three rate hypotheses from their audio envelopes. The best of the tested hypotheses
 is a **25/24 = 1.0416667** stretch of the FilmFour envelope, consistent with the
 standard PAL speed-up relative to the 24-fps copy. This establishes only the relative
-playback-rate relation between those two off-air copies. Scripts 10–11 use `0.96` as
+playback-rate relation between those two copies. Scripts 10–11 use `0.96` as
 a fixed release-to-FilmFour rate input from the earlier audit. Script 12 is consistent
 with that value, but it does not independently establish it for the release track,
 which is not one of script 12's inputs.
@@ -86,11 +112,13 @@ require `ffmpeg` / `ffprobe` as documented by the scripts. Source media are
 intentionally absent from CI, so CI checks importability, media-free tests and the
 integrity of the archived outputs; it cannot regenerate film-dependent measurements.
 
-The current citable repository snapshot is **v2026.10.14**, archived on Zenodo as
-[10.5281/zenodo.23355094](https://doi.org/10.5281/zenodo.23355094) (all versions:
-[10.5281/zenodo.23355093](https://doi.org/10.5281/zenodo.23355093)). It includes scripts 10–14,
+The current citable repository snapshot is **v2026.12.29**, a correction release (see
+Errata). The DOI for all versions is
+[10.5281/zenodo.23355093](https://doi.org/10.5281/zenodo.23355093) and resolves to the latest.
+The previous snapshot, v2026.10.14, is archived as
+[10.5281/zenodo.23355094](https://doi.org/10.5281/zenodo.23355094); it added scripts 10–14,
 the 2026-09-28 audit outputs and the Cinemetrics data. The first snapshot, v2026.09.19,
-preserves the analysis used for the essay.
+preserves the analysis used for earlier drafts of the essay.
 See [CITATION.cff](CITATION.cff), [CHANGELOG.md](CHANGELOG.md),
 [REPRODUCIBILITY.md](REPRODUCIBILITY.md) and [LICENSING.md](LICENSING.md).
 
@@ -98,7 +126,7 @@ See [CITATION.cff](CITATION.cff), [CHANGELOG.md](CHANGELOG.md),
 
 ## Archived outputs
 
-The original A.9 baseline is `outputs/a9_shots.json`:
+The original A.9 baseline, superseded on 2026-12-29 (see Errata), is `outputs/a9_shots.json`:
 
 - melee window 4300–4742 s on the 92.9-minute copy: **62 windowed shot segments,
   ASL 7.129032 s**, covering 442.0 s;
@@ -126,7 +154,7 @@ being silently changed.
 
 ## Relative-rate audit: what the 4.1667% claim rests on
 
-Script 12 extracts both off-air soundtracks as temporary 8 kHz mono PCM and converts
+Script 12 extracts both soundtracks as temporary 8 kHz mono PCM and converts
 them to 100 Hz log-RMS envelopes. Across **46 anchors**, each using a 20-second window,
 it tests three rate hypotheses:
 
@@ -183,7 +211,7 @@ offset range is not evidence of a valid mapping.
 
 ## PySceneDetect threshold sensitivity
 
-Script 13 uses a stretch present in both off-air copies to measure how
+Script 13 uses a stretch present in both copies to measure how
 `ContentDetector` behaves after the rate/offset mapping is applied. These are
 **cross-copy operational reference sets**, not manually annotated ground truth.
 
@@ -267,8 +295,8 @@ characters and does not infer cinematic shot-scale categories from the ratios.
 | 06 | 92.9-minute copy |
 | 10 | complete FilmFour recording + YuNet |
 | 11 | complete FilmFour recording + release SRT |
-| 12 | both off-air copies |
-| 13 | both off-air copies |
+| 12 | both copies |
+| 13 | both copies |
 | 14 | complete FilmFour recording + YuNet |
 
 ---
@@ -289,7 +317,7 @@ repository's MIT licence.
 
 ## Limitations
 
-- The relation of either off-air copy to a definitive commercial cut has not been independently established.
+- The relation of either copy to a definitive commercial cut has not been independently established.
 - The 92.9-minute copy is abridged; a coordinate on it is not automatically a coordinate on the release track or complete recording.
 - Audio matching establishes a strong relative rate signal, but edit/ad boundaries still require local alignment.
 - Subtitle-activity matching is local and search-range dependent.

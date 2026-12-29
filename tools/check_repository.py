@@ -43,6 +43,7 @@ required = [
     "CHANGELOG.md",
     "VERSION",
     "outputs/a9_shots.json",
+    "outputs/climax_shotlist_filmfour_2026-12-29.csv",
     "outputs/pal_rate_audit_2026-09-28.json",
     "outputs/subtitle_timebase_betrayal_2026-09-28.json",
     "outputs/manual_timebase_checks_2026-09-28.json",
@@ -91,7 +92,7 @@ for marker in (
     "No film, subtitle, frame-grab or extracted audio media is redistributed",
     "Time bases",
     "## Limitations",
-    "v2026.10.14",
+    "v2026.12.29",
     "LICENSING.md",
 ):
     if marker not in readme:
@@ -99,11 +100,11 @@ for marker in (
 
 version = (ROOT / "VERSION").read_text().strip() if (ROOT / "VERSION").exists() else None
 citation = (ROOT / "CITATION.cff").read_text() if (ROOT / "CITATION.cff").exists() else ""
-if version != "2026.10.14":
+if version != "2026.12.29":
     errors.append(f"unexpected release snapshot version: {version!r}")
 if (
     f'version: "{version}"' not in citation
-    or 'date-released: "2026-10-14"' not in citation
+    or 'date-released: "2026-12-29"' not in citation
 ):
     errors.append("CITATION.cff release metadata does not match VERSION/release date")
 
