@@ -9,7 +9,7 @@ The corrected sample consists of **17 complete consecutive shots**, bounded by t
 ## Reproducible data
 
 - [Shot timings CSV](first-love-betrayal-filmfour-17-shots.csv): 17 complete shots, start/end timestamps and frame indices in the source recording.
-- [Cinemetrics FACT .cmsx](first-love-betrayal-corrected.cmsx): corrected official-tool export; the public headline now reflects its count and total, with one remaining internal timing discrepancy in the published shot list.
+- [Cinemetrics FACT .cmsx](first-love-betrayal-corrected.cmsx): corrected official-tool export; the public headline now reflects its count and total, with one remaining internal timing discrepancy in the published shot list. The submitter's email address has been left out of this archived copy; nothing else in the export was changed.
 - [Standalone verifier](verify_dataset.py): checks CSV continuity and frame indices against the 17 shot-end markers in the FACT export.
 
 The source is a privately held 2026-01-12 FilmFour off-air recording, 720×576 at 25 fps, including advertisements outside this excerpt. The source-recording window is **2150.44–2298.32 s**. It is not the release print's time base. These boundaries were obtained with PySceneDetect 0.7.1 ContentDetector threshold 22 and checked against adjacent frames; threshold 18 introduced motion-related false positives. Shot scales were not classified. No video, subtitles, audio or film stills are redistributed.
