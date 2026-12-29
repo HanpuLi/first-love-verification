@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [2026.12.29] - 2026-12-29
+
+Correction release. It supersedes the A.9 figures and the source description in v2026.10.14.
+
 - Corrects the description of `first_love.mp4`: a shorter, abridged copy, not a broadcast
   recording. It is withdrawn as a source and its outputs are kept for the record only.
 - Adds `outputs/climax_shotlist_filmfour_2026-12-29.csv`, a frame-checked shot list of the
