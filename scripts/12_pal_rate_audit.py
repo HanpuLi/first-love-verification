@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the relative playback rate of the two off-air copies.
+"""Audit the relative playback rate of the two copies.
 
 This reproduces the 2026-08-26 audio-envelope experiment which compared three
 rate hypotheses before any local timebase offsets were interpreted:

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+- Corrects the description of `first_love.mp4`: a shorter, abridged copy, not a broadcast
+  recording. It is withdrawn as a source and its outputs are kept for the record only.
+- Adds `outputs/climax_shotlist_filmfour_2026-12-29.csv`, a frame-checked shot list of the
+  climax on the FilmFour recording, which supersedes the A.9 figures.
+- Records two label errors (Chiachi / Julie; the "betrayal" window) in the README Errata.
+
 ## [2026.10.14] - 2026-10-14
 
 Second citable snapshot; first release archived with a Zenodo DOI.
