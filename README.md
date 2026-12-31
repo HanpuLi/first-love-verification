@@ -113,7 +113,8 @@ intentionally absent from CI, so CI checks importability, media-free tests and t
 integrity of the archived outputs; it cannot regenerate film-dependent measurements.
 
 The current citable repository snapshot is **v2026.12.29**, a correction release (see
-Errata). The DOI for all versions is
+Errata), archived on Zenodo as
+[10.5281/zenodo.25831834](https://doi.org/10.5281/zenodo.25831834). The DOI for all versions is
 [10.5281/zenodo.23355093](https://doi.org/10.5281/zenodo.23355093) and resolves to the latest.
 The previous snapshot, v2026.10.14, is archived as
 [10.5281/zenodo.23355094](https://doi.org/10.5281/zenodo.23355094); it added scripts 10–14,
