@@ -15,7 +15,7 @@ identifiers:
     value: "10.5281/zenodo.23355093"
     description: "Concept DOI for all versions (resolves to the latest)"
   - type: doi
-    value: "10.5281/zenodo.23355094"
-    description: "Version DOI for v2026.10.14"
+    value: "10.5281/zenodo.25831834"
+    description: "Version DOI for v2026.12.29"
 date-released: "2026-12-29"
 license: MIT
